@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SHOP.CO — стильная одежда на каждый день. Новые коллекции, лучшие модели и вдохновение для вашего образа.">
+  <title>SHOP.CO — Найдите свой стиль</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="announcement">
+    <p>Получите скидку 20% на первый заказ. <a href="#new-arrivals">Зарегистрируйтесь сейчас</a></p>
+    <a class="announcement__close" href="#main" aria-label="Закрыть объявление">×</a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="wordmark" href="#top" aria-label="SHOP.CO — на главную">SHOP.CO</a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-dropdown" href="#new-arrivals">Магазин <span aria-hidden="true">⌄</span>
+          <span class="dropdown-menu">
+            <span>Новинки</span>
+            <span>Бестселлеры</span>
+            <span>Одежда</span>
+          </span>
+        </a>
+        <a href="#new-arrivals">Новинки</a>
+        <a href="#top-selling">Бренды</a>
+      </nav>
+      <form class="search" role="search" action="#top-selling">
+        <button type="submit" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+        <input type="search" aria-label="Поиск товаров" placeholder="Поиск товаров...">
+      </form>
+      <div class="header-actions">
+        <a class="icon-link mobile-search" href="#top-selling" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </a>
+        <a class="icon-link" href="#new-arrivals" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.5L21 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        </a>
+        <a class="icon-link" href="#newsletter" aria-label="Личный кабинет">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <p class="eyebrow">НОВАЯ КОЛЛЕКЦИЯ · 2025</p>
+          <h1 id="hero-title">НАЙДИТЕ<br>СВОЙ СТИЛЬ</h1>
+          <p class="hero-description">Откройте для себя коллекцию одежды, которая отражает ваш характер и помогает каждый день чувствовать себя уверенно.</p>
+          <a class="button button--dark" href="#new-arrivals">Смотреть коллекцию</a>
+          <div class="hero-stats" aria-label="SHOP.CO в цифрах">
+            <div><strong>200+</strong><span>международных брендов</span></div>
+            <div><strong>2 000+</strong><span>качественных товаров</span></div>
+            <div><strong>30 000+</strong><span>довольных покупателей</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85"
+            alt="Модель в голубом образе из новой коллекции"
+            fetchpriority="high">
+          <svg class="sparkle sparkle--large" viewBox="0 0 104 104" aria-hidden="true"><path d="M52 0c5.2 26.8 25.2 46.8 52 52-26.8 5.2-46.8 25.2-52 52C46.8 77.2 26.8 57.2 0 52 26.8 46.8 46.8 26.8 52 0Z"></path></svg>
+          <svg class="sparkle sparkle--small" viewBox="0 0 56 56" aria-hidden="true"><path d="M28 0c2.8 14.4 13.6 25.2 28 28-14.4 2.8-25.2 13.6-28 28C25.2 41.6 14.4 30.8 0 28 14.4 25.2 25.2 14.4 28 0Z"></path></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-strip" aria-label="Бренды">
+      <div class="brand-strip__inner container">
+        <span class="brand brand--versace">VERSACE</span>
+        <span class="brand brand--zara">ZARA</span>
+        <span class="brand brand--gucci">GUCCI</span>
+        <span class="brand brand--prada">PRADA</span>
+        <span class="brand brand--calvin">Calvin Klein</span>
+      </div>
+    </section>
+
+    <section class="product-section container" id="new-arrivals">
+      <div class="section-heading">
+        <h2>НОВИНКИ</h2>
+        <a class="text-link" href="#top-selling">Смотреть всё <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a class="product-image" href="#top-selling">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85" alt="Чёрная футболка с графическим принтом" loading="lazy">
+            <span class="product-badge">NEW</span>
+          </a>
+          <h3><a href="#top-selling">Футболка с графическим принтом</a></h3>
+          <div class="rating"><span>★★★★★</span> 4.5/<span class="rating-total">5</span></div>
+          <p class="price">$120 <span class="old-price">$150</span><span class="discount">-20%</span></p>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#top-selling">
+            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85" alt="Футболка из плотного хлопка в нейтральном оттенке" loading="lazy">
+          </a>
+          <h3><a href="#top-selling">Футболка из плотного хлопка</a></h3>
+          <div class="rating"><span>★★★★★</span> 4.8/<span class="rating-total">5</span></div>
+          <p class="price">$240</p>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#top-selling">
+            <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=85" alt="Рубашка в клетку свободного кроя" loading="lazy">
+            <span class="product-badge">NEW</span>
+          </a>
+          <h3><a href="#top-selling">Рубашка в клетку свободного кроя</a></h3>
+          <div class="rating"><span>★★★★<span class="star-muted">★</span></span> 4.2/<span class="rating-total">5</span></div>
+          <p class="price">$180</p>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#top-selling">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=85" alt="Кожаная куртка классического кроя" loading="lazy">
+          </a>
+          <h3><a href="#top-selling">Куртка из эко-кожи</a></h3>
+          <div class="rating"><span>★★★★★</span> 4.9/<span class="rating-total">5</span></div>
+          <p class="price">$280</p>
+        </article>
+      </div>
+      <a class="button button--light section-button" href="#top-selling">Смотреть все новинки</a>
+    </section>
+
+    <section class="product-section product-section--top container" id="top-selling">
+      <div class="section-heading">
+        <h2>ПОПУЛЯРНОЕ</h2>
+        <a class="text-link" href="#dress-styles">Смотреть всё <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a class="product-image" href="#dress-styles"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs2_op2ed44Iib3R3m_Jna1e1kXKjTi6QWrpt-pP9BQw&s=10" alt="Современный мужской образ с пиджаком" loading="lazy"></a>
+          <h3><a href="#dress-styles">Пиджак повседневного кроя</a></h3>
+          <div class="rating"><span>★★★★★</span> 4.8/<span class="rating-total">5</span></div>
+          <p class="price">$212 <span class="old-price">$242</span><span class="discount">-12%</span></p>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#dress-styles"><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRTh3-LUEqUpbXQ2dgcmGdqyXYUdouT6w6snDKPUCCNIppChGl1kvNge3OwAF8XVcmJ9elL-_K0T5_J8x2DKciCr10Oitl5hDCBZVOcUksMEdiO01ezFYx7kN-f6iA2-qNKAum-Jfk&usqp=CAc" alt="Синие джинсы прямого кроя" loading="lazy"></a>
+          <h3><a href="#dress-styles">Джинсы свободного кроя</a></h3>
+          <div class="rating"><span>★★★★★</span> 4.6/<span class="rating-total">5</span></div>
+          <p class="price">$145</p>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#dress-styles"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85" alt="Лёгкая верхняя одежда цвета хаки" loading="lazy"></a>
+          <h3><a href="#dress-styles">Парка с капюшоном</a></h3>
+          <div class="rating"><span>★★★★<span class="star-muted">★</span></span> 4.4/<span class="rating-total">5</span></div>
+          <p class="price">$180</p>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#dress-styles"><img src="data:image/webp;base64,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" alt="Белая базовая футболка" loading="lazy"></a>
+          <h3><a href="#dress-styles">Базовая футболка</a></h3>
+          <div class="rating"><span>★★★★★</span> 4.7/<span class="rating-total">5</span></div>
+          <p class="price">$80</p>
+        </article>
+      </div>
+      <a class="button button--light section-button" href="#dress-styles">Смотреть популярное</a>
+    </section>
+
+    <section class="style-section container" id="dress-styles">
+      <div class="style-panel">
+        <div class="style-intro">
+          <div class="style-intro__sticky">
+            <p class="eyebrow">НАЙДИТЕ СВОЙ ОБРАЗ</p>
+            <h2>ОДЕВАЙТЕСЬ<br>СВОБОДНО</h2>
+            <p>От повседневного комфорта до выразительной классики — выберите стиль, который подходит именно вам.</p>
+          </div>
+        </div>
+        <div class="style-grid">
+          <a class="style-card style-card--casual" href="#new-arrivals"><span>Повседневный</span><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85" alt="Свободный повседневный образ" loading="lazy"></a>
+          <a class="style-card style-card--formal" href="#new-arrivals"><span>Элегантный</span><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85" alt="Классический костюм" loading="lazy"></a>
+          <a class="style-card style-card--party" href="#new-arrivals"><span>Для вечера</span><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Выразительный вечерний образ" loading="lazy"></a>
+          <a class="style-card style-card--gym" href="#new-arrivals"><span>Спортивный</span><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85" alt="Спортивная одежда для тренировок" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section container" aria-labelledby="reviews-title">
+      <div class="section-heading">
+        <h2 id="reviews-title">НАШИ ПОКУПАТЕЛИ</h2>
+        <div class="review-arrows"><a href="#reviews-title" aria-label="Предыдущий отзыв">←</a><a href="#reviews-title" aria-label="Следующий отзыв">→</a></div>
+      </div>
+      <div class="review-grid">
+        <article class="review-card"><div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div><h3>Майкл О. <span aria-label="Проверенный покупатель">✓</span></h3><p>«Качество просто отличное, а размер подошёл идеально. Уже выбрал следующую вещь!»</p></article>
+        <article class="review-card"><div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div><h3>Мария К. <span aria-label="Проверенный покупатель">✓</span></h3><p>«Очень приятный материал и быстрая доставка. Теперь это мой любимый магазин.»</p></article>
+        <article class="review-card"><div class="review-stars" aria-label="5 из 5 звёзд">★★★★★</div><h3>Дмитрий С. <span aria-label="Проверенный покупатель">✓</span></h3><p>«Нашёл именно то, что искал. Классные вещи, которые легко сочетать каждый день.»</p></article>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="newsletter">
+      <div class="newsletter container">
+        <h2>БУДЬТЕ В КУРСЕ<br>НАШИХ НОВИНОК</h2>
+        <form class="newsletter-form" action="#newsletter">
+          <label class="sr-only" for="email">Ваш адрес электронной почты</label>
+          <div class="email-field"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg><input id="email" type="email" placeholder="Введите ваш email" required></div>
+          <button type="submit">Подписаться на рассылку</button>
+        </form>
+      </div>
+      <div class="footer-content container">
+        <div class="footer-brand">
+          <a class="wordmark" href="#top">SHOP.CO</a>
+          <p>Одежда для тех, кто хочет быть собой. Стиль, комфорт и качество каждый день.</p>
+          <div class="social-links" aria-label="Социальные сети"><a href="#newsletter" aria-label="X">𝕏</a><a href="#newsletter" aria-label="Facebook">f</a><a href="#newsletter" aria-label="Instagram">◎</a><a href="#newsletter" aria-label="GitHub">◉</a></div>
+        </div>
+        <div class="footer-column"><h3>КОМПАНИЯ</h3><a href="#top">О нас</a><a href="#top">Вакансии</a><a href="#top">Бренды</a><a href="#top">Контакты</a></div>
+        <div class="footer-column"><h3>ПОМОЩЬ</h3><a href="#top">Поддержка</a><a href="#top">Доставка</a><a href="#top">Возврат товара</a><a href="#top">Политика конфиденциальности</a></div>
+        <div class="footer-column"><h3>ВОПРОСЫ</h3><a href="#top">Аккаунт</a><a href="#top">Мои заказы</a><a href="#top">Оплата</a><a href="#top">Отследить заказ</a></div>
+        <div class="footer-column"><h3>РЕСУРСЫ</h3><a href="#top">Бесплатные книги</a><a href="#top">Разработка</a><a href="#top">Как работать с сайтом</a><a href="#top">YouTube</a></div>
+      </div>
+      <div class="footer-bottom container"><p>SHOP.CO © 2025. Все права защищены.</p><div class="payment-methods" aria-label="Способы оплаты"><span>VISA</span><span>PayPal</span><span>●●●</span><span> Pay</span></div></div>
+    </footer>
+  </main>
+
+  <a class="back-to-top" href="#top" aria-label="Вернуться наверх">↑</a>
+</body>
+</html>
